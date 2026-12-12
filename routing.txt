@@ -1,0 +1,15 @@
+expressions folder: 
+Expr.h / Expr.cpp                  base class  - done 
+BinaryExpr.h / BinaryExpr.cpp                  - done
+ConstExpr, AddExpr, ... .h/.cpp    one pair per class   - tbd 
+ -- eveyrthing here needs more comments
+
+i needed to add another folder because it was so messy it was killing me; i think everything should be included correclty with
+with the folder inside all the include statements also ( i pray )
+
+visitors folder: 
+Visitor.h                          interface only, no .cpp needed   - done
+NumVisitor.h / NumVisitor.cpp     evaluator   - needs comments 
+
+this has no desginated folder... 
+TestAll.cpp                       tests and main  - tbd 
